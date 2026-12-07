@@ -136,5 +136,5 @@ repository link and the video link before the deadline.
 - Expand table-query handling for multi-condition lookups (e.g., city-specific 20% hotel limit adjustments in `6.2`).
 
 ### AI tools used
-- Used Claude design, and debug the BM25 retriever (`assistant/retriever.py`), extractive fallback (`assistant/extractor.py`), QA pipeline (`assistant/qa.py`), test suite (`tests/test_assistant.py`), and documentation. All code was verified by running `python -m pytest -v` (37/37 passing).
+- Used Claude to design, and debug the BM25 retriever (`assistant/retriever.py`), extractive fallback (`assistant/extractor.py`), QA pipeline (`assistant/qa.py`), test suite (`tests/test_assistant.py`), and documentation. All code was verified by running `python -m pytest -v` (37/37 passing).
 
