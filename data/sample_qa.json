@@ -1,0 +1,66 @@
+[
+  {
+    "question": "How many casual leaves do I get in a year?",
+    "section": "4.1",
+    "answer": "6 days of casual leave a year.",
+    "must_include": [
+      "6"
+    ]
+  },
+  {
+    "question": "How many days a week can I work from home?",
+    "section": "5.1",
+    "answer": "Up to 3 days a week, but not on Wednesday.",
+    "must_include": [
+      "3"
+    ]
+  },
+  {
+    "question": "What is the hotel limit per night for grade G2 in India?",
+    "section": "6.2",
+    "answer": "₹4,500 per night.",
+    "must_include": [
+      "4500"
+    ]
+  },
+  {
+    "question": "What is the notice period for a manager?",
+    "section": "8.1",
+    "answer": "120 days.",
+    "must_include": [
+      "120"
+    ]
+  },
+  {
+    "question": "How much memory do software engineers get in their laptop?",
+    "section": "9.1",
+    "answer": "32 GB.",
+    "must_include": [
+      "32"
+    ]
+  },
+  {
+    "question": "What is the sum insured for my parents?",
+    "section": "11.2",
+    "answer": "₹3,00,000 per year, and you pay the premium.",
+    "must_include": [
+      "300000"
+    ]
+  },
+  {
+    "question": "How long is probation?",
+    "section": "13.1",
+    "answer": "3 months.",
+    "must_include": [
+      "3"
+    ]
+  },
+  {
+    "question": "Is there a free bus from the railway station to the office?",
+    "section": null,
+    "answer": "The handbook does not cover this. Please ask HR.",
+    "must_include": [
+      "ask hr"
+    ]
+  }
+]
